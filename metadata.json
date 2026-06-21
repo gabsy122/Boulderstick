@@ -1,0 +1,6 @@
+{
+  "name": "Stick Figure Bouldering",
+  "description": "A responsive 2D physics-based bouldering game. Control a stick figure's hands & feet to conquer 200 progressive gym & rock climbing problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
